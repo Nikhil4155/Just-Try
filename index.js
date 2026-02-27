@@ -8,7 +8,7 @@ let outputbox = document.getElementById("textbox");
 resultButton.addEventListener("click",function() {
     let a = Number(num1.value);
     let b = Number(num2.value);
-
+    let c = a;
     let choice = operation.value;
     let result;
 
